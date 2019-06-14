@@ -1,4 +1,4 @@
-﻿## AE_sdk_util
+﻿# AE_sdk_util
 After Effects SDKで必要な**Output Flags**と**Version**を計算するアプリです。
 
 
@@ -10,7 +10,7 @@ After Effects SDKで必要な**Output Flags**と**Version**を計算するアプ
 ## License
 This software is released under the MIT License, see LICENSE. 
 
-# Authors
+## Authors
 
 bry-ful(Hiroshi Furuhashi) http://bryful.yuzu.bz/  
 twitter:[bryful](https://twitter.com/bryful)  
